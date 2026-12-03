@@ -1,0 +1,8 @@
+# Physical ds_0 is supplied by the application and always uses Druid.
+# No default partitions: configure real tables and sharding keys before production use.
+rules:
+  - !SINGLE
+    tables:
+      - ds_0.*
+props:
+  sql-show: false

@@ -1,0 +1,6 @@
+target-version = "py39"
+line-length = 88
+
+[format]
+indent-style = "space"
+quote-style = "double"

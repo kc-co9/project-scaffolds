@@ -1,0 +1,8 @@
+**/target/
+.idea/
+*.iml
+.DS_Store
+.verification/
+.ruff_cache/
+**/__pycache__/
+*.py[cod]

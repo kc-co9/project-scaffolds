@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<archetype-descriptor xmlns="https://maven.apache.org/plugins/maven-archetype-plugin/archetype-descriptor/1.2.0" name="microservice-archetype">
+  <fileSets>
+    <fileSet filtered="true" encoding="UTF-8">
+      <directory />
+      <includes>
+        <include>README.md</include>
+        <include>.gitignore</include>
+        <include>AGENTS.md</include>
+      </includes>
+    </fileSet>
+    <fileSet filtered="true" encoding="UTF-8">
+      <directory />
+      <includes>
+        <include>ARCHITECTURE.md</include>
+        <include>PROGRESS.md</include>
+        <include>docs/**/*.md</include>
+      </includes>
+    </fileSet>
+    <fileSet filtered="false" encoding="UTF-8">
+      <directory>scripts</directory>
+      <includes>
+        <include>**/*.sh</include>
+        <include>**/*.py</include>
+      </includes>
+    </fileSet>
+  </fileSets>
+  <modules>
+    <module id="common" dir="__rootArtifactId__-common" name="${rootArtifactId}-common">
+      <fileSets>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory />
+          <includes>
+            <include>README.md</include>
+            <include>.gitignore</include>
+            <include>AGENTS.md</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+          <directory>src/main/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+      </fileSets>
+    </module>
+    <module id="gateway" dir="__rootArtifactId__-gateway" name="${rootArtifactId}-gateway">
+      <fileSets>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory />
+          <includes>
+            <include>README.md</include>
+            <include>.gitignore</include>
+            <include>AGENTS.md</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+          <directory>src/main/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory>src/main/resources</directory>
+          <includes>
+            <include>**/*</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+          <directory>src/test/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+      </fileSets>
+    </module>
+    <module id="management" dir="__rootArtifactId__-management" name="${rootArtifactId}-management">
+      <fileSets>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory />
+          <includes>
+            <include>README.md</include>
+            <include>.gitignore</include>
+            <include>AGENTS.md</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+          <directory>src/main/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory>src/main/resources</directory>
+          <includes>
+            <include>**/*</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+          <directory>src/test/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+      </fileSets>
+    </module>
+    <module id="plugin" dir="__rootArtifactId__-plugin" name="${rootArtifactId}-plugin">
+      <fileSets>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory />
+          <includes>
+            <include>README.md</include>
+            <include>.gitignore</include>
+            <include>AGENTS.md</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+          <directory>src/main/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" encoding="UTF-8" packaged="true">
+          <directory>src/test/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory>src/main/resources</directory>
+          <includes>
+            <include>**/*</include>
+          </includes>
+        </fileSet>
+      </fileSets>
+    </module>
+    <module id="service" dir="__rootArtifactId__-service" name="${rootArtifactId}-service">
+      <fileSets>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory />
+          <includes>
+            <include>README.md</include>
+            <include>.gitignore</include>
+            <include>AGENTS.md</include>
+          </includes>
+        </fileSet>
+      </fileSets>
+      <modules>
+        <module id="service-facade" dir="__rootArtifactId__-service-facade" name="${rootArtifactId}-service-facade">
+          <fileSets>
+            <fileSet filtered="true" encoding="UTF-8">
+              <directory />
+              <includes>
+                <include>README.md</include>
+                <include>.gitignore</include>
+                <include>AGENTS.md</include>
+              </includes>
+            </fileSet>
+            <fileSet filtered="true" packaged="true" encoding="UTF-8">
+              <directory>src/main/java</directory>
+              <includes>
+                <include>**/*.java</include>
+              </includes>
+            </fileSet>
+          </fileSets>
+        </module>
+        <module id="service-server" dir="__rootArtifactId__-service-server" name="${rootArtifactId}-service-server">
+          <fileSets>
+            <fileSet filtered="true" encoding="UTF-8">
+              <directory />
+              <includes>
+                <include>README.md</include>
+                <include>.gitignore</include>
+                <include>AGENTS.md</include>
+              </includes>
+            </fileSet>
+            <fileSet filtered="true" packaged="true" encoding="UTF-8">
+              <directory>src/main/java</directory>
+              <includes>
+                <include>**/*.java</include>
+              </includes>
+            </fileSet>
+            <fileSet filtered="true" encoding="UTF-8">
+              <directory>src/main/resources</directory>
+              <includes>
+                <include>**/*</include>
+              </includes>
+            </fileSet>
+            <fileSet filtered="true" packaged="true" encoding="UTF-8">
+              <directory>src/test/java</directory>
+              <includes>
+                <include>**/*.java</include>
+              </includes>
+            </fileSet>
+          </fileSets>
+        </module>
+      </modules>
+    </module>
+    <module id="test" dir="__rootArtifactId__-test" name="${rootArtifactId}-test">
+      <fileSets>
+        <fileSet filtered="true" encoding="UTF-8">
+          <directory />
+          <includes>
+            <include>README.md</include>
+            <include>.gitignore</include>
+            <include>AGENTS.md</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+          <directory>src/main/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+          <directory>src/test/java</directory>
+          <includes>
+            <include>**/*.java</include>
+          </includes>
+        </fileSet>
+      </fileSets>
+    </module>
+  </modules>
+</archetype-descriptor>

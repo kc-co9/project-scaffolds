@@ -1,0 +1,9 @@
+.idea/
+**/logs/
+*.log
+*.iml
+**/target/
+.DS_Store
+.env
+.harness/
+**/__pycache__/

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="${package}.repository.mapper.DemoMapper">
+  <resultMap id="demoRecord" type="${package}.repository.entity.DemoEntity">
+    <id property="id" column="id"/>
+    <result property="businessCode" column="business_code"/>
+    <result property="createTime" column="create_time"/>
+    <result property="updateTime" column="update_time"/>
+    <result property="isDeleted" column="is_deleted"/>
+    <result property="version" column="version"/>
+  </resultMap>
+  <select id="findActiveByBusinessCode" resultMap="demoRecord">
+    SELECT id, business_code, create_time, update_time, is_deleted, version
+    FROM demo_record
+    WHERE business_code = #{businessCode} AND is_deleted = 0
+  </select>
+</mapper>

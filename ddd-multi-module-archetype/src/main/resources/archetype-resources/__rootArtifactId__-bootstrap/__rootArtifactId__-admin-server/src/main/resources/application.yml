@@ -1,0 +1,21 @@
+server:
+  port: 8081
+spring:
+  profiles:
+    default: local
+  application:
+    name: ${rootArtifactId}-admin-server
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+logging:
+  file:
+    path: #[[${LOG_PATH:logs}]]#
+  level:
+    root: #[[${LOGGING_LEVEL_ROOT:INFO}]]#
+app:
+  rate-limit:
+    enabled: #[[${RATE_LIMIT_ENABLED:true}]]#
+    permits-per-second: #[[${RATE_LIMIT_PERMITS_PER_SECOND:100.0}]]#
